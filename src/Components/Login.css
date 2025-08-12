@@ -1,0 +1,251 @@
+:root{
+  text-transform: capitalize;
+  
+}
+
+.login-background {
+  height: 100vh;
+  width: 100vw;  
+  display: flex;
+  align-items: center;
+  background-image: url('../assets/photo1.jpg');
+  background-size: cover;  
+  background-position: center;
+  background-repeat: no-repeat; 
+
+}
+
+.form-container{
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid rgb(138, 135, 135);
+  border-radius: 50px;
+  min-height:600px;
+  min-width: 535px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  margin-left: 100px;
+  box-shadow: 40px 40px 50px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
+  
+
+}
+
+.flag-img{
+  position: absolute;
+  width:536px;
+  height:190px;
+  padding:8px;
+  padding-bottom: 0px;
+  top: -23px;
+  /* left: px */
+}
+.login-img{
+  width: 250px;
+}
+
+.title-container{
+  box-sizing: border-box;
+  display: flex;
+  padding-left: 30px;
+  align-items: center;
+  margin-top: 130px;
+}
+.title-container h1 {
+  font-size: 40px;
+  margin: 0; 
+  font-family: "Edu SA Hand", cursive;
+  
+}
+.title-box{
+  min-width: 233.962px;
+}
+
+
+form{
+  display: flex;
+  width: 80%;
+  flex-direction: column;
+  padding: 5px;
+  padding-top: 0;
+  
+
+}
+#email-container{
+  padding-top: 0;
+}
+#email-container span{
+  padding-top: 0;
+}
+
+
+.form-items{
+  display: flex;
+  flex-direction: column;
+  padding: 5px;
+}
+
+.form-items input{
+  height: 30px;
+  border-radius: 5px;
+  border: 1px solid rgb(157, 155, 151);
+}
+.form-items span{
+  padding: 5px;
+}
+
+.btn-submit{
+  width: 50px;
+  align-self: center;
+  padding: 5px;
+  margin-top: 10px;
+  width: 100px;
+  border-radius: 10px;
+  border: 1px solid gray;
+  background: rgb(124, 124, 201);
+}
+.register{
+  position: absolute;
+  bottom: 44px;
+  right: 70px;
+  border: none;
+  text-decoration: underline;
+}
+.btn-submit:hover{
+  transform: scale(1.1);
+  background: rgb(96, 96, 210);
+  transition: transform 0.3s ease;
+}
+
+.form-items input:hover{
+   transform: scale(1.1);
+  transition: transform 0.3s ease;
+  border: 1px solid rgb(96, 96, 210);
+} 
+.form-items input:focus{
+  border: 1px solid rgb(96, 96, 210);
+}
+
+.register:hover{
+  transform: scale(1.1);
+  color: rgb(96, 96, 210);
+  transition: transform 0.3s ease;
+}
+
+
+
+
+@media (max-width:1000px) {
+  .login-background {
+    justify-content: center;
+  }
+  .form-container{
+    min-width: 350px;
+    margin-left:0;
+  
+   
+  }
+
+  
+  
+
+}
+
+.login-img2{
+  width:180px;
+  padding: 0;
+  height: 150px;
+  margin-top: 0;
+}
+
+
+@media (max-width:700px) {
+  .login-background {
+  background-image: url('../assets/chatgpt.png');
+}
+.title-container{
+  margin-top: 55px;
+  display: flex;
+  flex-direction:column;
+  width: 100%;
+  /* background: red; */
+}
+.title-box{
+  min-width: 328px;
+}
+.flag-img{
+  top: -09px;
+  left: -10px;
+  width:368px;
+  height:140px;
+  padding-top: 0px;
+  z-index: 1;
+  padding: 10px;
+  box-sizing: border-box;
+ 
+}
+
+.login-img{
+  width: 180px;
+}
+
+.title-container h1 {
+
+  min-width: 310px;
+  padding-left: 18px;
+  margin-top: 30px;
+}
+.title-container{
+  padding-left: 0;
+}
+
+#typewitting{
+  padding-left: 50px;
+}
+
+.register{
+  position: absolute;
+  right:42px;
+  bottom: 50px;
+}
+.login-img2{
+  width:130px;
+  height: 120px;
+}
+
+}
+/*Register page  */
+
+
+.register-div{
+  margin-top: 10px;
+}
+
+.login-btn {
+  position: absolute;
+  bottom: 49px;
+  right: 50px;
+  text-decoration: underline;
+  border: none;
+
+}
+
+.login-btn:hover{
+  transform: scale(1.1);
+  color: rgb(96, 96, 210);
+  transition: transform 0.3s ease;
+}
+
+
+
+
+
+
+
+
+
